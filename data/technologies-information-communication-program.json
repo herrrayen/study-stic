@@ -1,0 +1,14 @@
+{
+  "institution": "Institut Supérieur des technologies de l'Information et de la Communication",
+  "degreeType": "Licence",
+  "domain": "Sciences Exactes et Technologies",
+  "mention": "Science de l’Informatique \"Computer Science\"",
+  "specialty": "Tronc commun / Génie Logiciel et Système d'Information",
+  "notes": [
+    "Cr: Crédit",
+    "Coef: Coefficient",
+    "Nat: Nature",
+    "Rg: Régime d'examen"
+  ],
+  "source": "updated mention-based program dataset"
+}
