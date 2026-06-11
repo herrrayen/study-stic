@@ -1,26 +1,28 @@
+import Link from "next/link";
+
 export default function Navbar() {
   return (
     <nav className="topbar">
-      <a href="/" className="logo-link">
+      <Link href="/" className="logo-link">
         <div className="logo">
           <span className="logo-dot"></span>
           Study-stic
         </div>
-      </a>
+      </Link>
       <ul className="nav-links">
         <li>
-          <a href="/exams">Exams</a>
+          <Link href="/exams">Examens</Link>
         </li>
         <li>
-          <a href="/courses">Courses</a>
+          <Link href="/courses">Cours</Link>
         </li>
         <li>
-          <a href="/departments">Departments</a>
+          <Link href="/departments">Départements</Link>
         </li>
         <li>
-          <a href="/get-started" className="nav-cta">
-            Get started
-          </a>
+          <Link href="/get-started" className="nav-cta">
+            Commencer
+          </Link>
         </li>
       </ul>
     </nav>

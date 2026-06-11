@@ -3,8 +3,8 @@ import PageTemplate from "@/components/page-template";
 export default function CoursesPage() {
   return (
     <PageTemplate
-      title="Course overview"
-      description="List your courses, syllabus links, and helpful materials in this section."
+      title="Aperçu des cours"
+      description="Retrouvez les cours, les plans de modules et les supports utiles dans cette section."
     />
   );
 }

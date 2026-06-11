@@ -71,6 +71,65 @@ main {
   color: var(--accent);
 }
 
+.page-list {
+  display: grid;
+  gap: 0.85rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.page-list li {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--ink);
+  font-weight: 600;
+  overflow: hidden;
+}
+
+.department-picker summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 1rem 1.1rem;
+}
+
+.department-picker summary::-webkit-details-marker {
+  display: none;
+}
+
+.department-picker summary::after {
+  content: "+";
+  float: right;
+  color: var(--accent);
+  font-weight: 800;
+}
+
+.department-picker[open] summary {
+  border-bottom: 1px solid var(--border);
+}
+
+.department-picker[open] summary::after {
+  content: "-";
+}
+
+.specialty-list {
+  display: grid;
+  gap: 0.65rem;
+  list-style: none;
+  margin: 0;
+  padding: 0.9rem 1.1rem 1.1rem;
+}
+
+.specialty-list li {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 0.75rem 0.85rem;
+}
+
 .hero-card {
   padding: 2.5rem;
 }

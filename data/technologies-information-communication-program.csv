@@ -1,2 +1,58 @@
-institution,degreeType,domain,mention,specialty,source
-Institut Supérieur des technologies de l'Information et de la Communication,Licence,Sciences Exactes et Technologies,Science de l’Informatique "Computer Science",Tronc commun / Génie Logiciel et Système d'Information,updated mention-based program dataset
+semester,ue_code,ue_label,ue_credits,ue_coefficient,ue_nature,ue_exam_regime,course_code,course_label,course_coefficient,course_credits,course_exam_regime,hours_course,hours_td,hours_tp,hours_integrated,hours_total
+1,573199130,Systèmes d'exploitation et architecture,7,3.5,Fond,MX,573199131,Système d'exploitation 1,1.5,3,MX,21,0,21,,42
+1,573199130,Systèmes d'exploitation et architecture,7,3.5,Fond,MX,573199132,Systèmes logiques et architecture des ordinateurs,2,4,MX,31.5,10.5,10.5,,52.5
+1,573199140,Logique et multimédia,6,3,Fond,MX,573199142,Technologies multimédias,1.5,3,MX,21,0,21,,42
+1,573199140,Logique et multimédia,6,3,Fond,MX,573199141,Logique formelle,1.5,3,MX,21,10.5,0,,31.5
+1,573199120,Algorithmique et programmation 1,7,3.5,Fond,MX,573199121,Algorithmique et structure de données,2,4,MX,21,21,0,,42
+1,573199120,Algorithmique et programmation 1,7,3.5,Fond,MX,573199122,Atelier programmation 1,1.5,3,MX,10.5,0,31.5,,42
+1,573199110,Mathématiques 1,6,3,Fond,MX,573199112,Analyse 1,1.5,3,MX,21,21,0,,42
+1,573199110,Mathématiques 1,6,3,Fond,MX,573199111,Algèbre 1,1.5,3,MX,21,21,0,,42
+1,573199150,Unité transversale,4,2,Trans,CC,573199152,Techniques de communication 1,1,2,CC,0,21,0,,21
+1,573199150,Unité transversale,4,2,Trans,CC,573199151,Anglais 1,1,2,CC,0,21,0,,21
+2,573199210,Mathématiques 2,6,3,Fond,MX,573199212,Analyse 2,1.5,3,MX,21,21,0,,42
+2,573199210,Mathématiques 2,6,3,Fond,MX,573199211,Algèbre 2,1.5,3,MX,21,21,0,,42
+2,573199240,Bases de données,4,2,Fond,MX,573199241,Fondements des bases de données,2,4,MX,21,21,0,,42
+2,573199230,Systèmes d'exploitation et réseaux,7,3.5,Fond,MX,573199232,Fondements des réseaux,2,4,MX,31.5,0,10.5,,42
+2,573199230,Systèmes d'exploitation et réseaux,7,3.5,Fond,MX,573199231,Système d'exploitation 2,1.5,3,MX,21,0,21,,42
+2,573199220,Algorithmique et programmation 2,7,3.5,Fond,MX,573199223,Programmation Python,1,2,MX,10.5,0,21,,31.5
+2,573199220,Algorithmique et programmation 2,7,3.5,Fond,MX,573199221,"Algorithmique, structure de données et complexité",1.5,3,MX,21,21,0,,42
+2,573199220,Algorithmique et programmation 2,7,3.5,Fond,MX,573199222,Atelier de programmation 2,1,2,MX,10.5,0,31.5,,42
+2,573199250,Unité transversale,6,3,Trans,CC,573199253,Culture et compétences numériques,1,2,CC,0,0,21,,21
+2,573199250,Unité transversale,6,3,Trans,CC,573199252,Techniques de communication 2,1,2,CC,0,21,0,,21
+2,573199250,Unité transversale,6,3,Trans,CC,573199251,Anglais 2,1,2,CC,0,21,0,,21
+3,573103310,Probabilité,4,2,Fond,MX,573103311,Probabilité et statistique,2,4,MX,21,10.5,10.5,,42
+3,573103350,CPOO,7,3.5,Fond,MX,573103314,Conception des systèmes d'information,1.5,3,MX,21,21,0,,42
+3,573103350,CPOO,7,3.5,Fond,MX,573103315,Programmation Java,2,4,MX,21,0,42,,63
+3,573103320,Automates et optimisation,4,2,Fond,MX,573103313,Graphes et optimisation,1,2,MX,21,10.5,0,,42
+3,573103320,Automates et optimisation,4,2,Fond,MX,573103312,Théorie des langages des automates,1,2,MX,21,10.5,0,,31.5
+3,573103330,Bases de données et réseaux,5,2.5,Fond,MX,573103316,Ingénierie des bases de données,1.5,3,MX,21,0,21,,42
+3,573103330,Bases de données et réseaux,5,2.5,Fond,MX,573103317,Services des réseaux,1,2,MX,21,0,10.5,,31.5
+3,573103340,Langue et culture,4,2,Trans,CC,573103319,Gestion d'entreprise,1,2,CC,21,0,0,,21
+3,573103340,Langue et culture,4,2,Trans,CC,573103318,Anglais 3,1,2,CC,0,21,0,,21
+3,169905723,Web & Images,6,3,,MX,169915860,Traitement d'images,1.5,3,MX,21,,10.5,,
+3,169905723,Web & Images,6,3,,MX,169915859,Front-end web,1.5,3,MX,21,,10.5,,
+4,573103430,Compilation & tests,5,2.5,Fond,MX,573103416,Tests de logiciels (certification ISTQB),1,2,MX,21,0,10.5,,31.5
+4,573103430,Compilation & tests,5,2.5,Fond,MX,573103415,Techniques de compilation,1.5,3,MX,21,10.5,21,,52.5
+4,573103420,Indexation et Web,5,2.5,Fond,MX,573103414,Technologies et programmation web,1.5,3,MX,21,0,21,,42
+4,573103420,Indexation et Web,5,2.5,Fond,MX,573103413,Techniques d'indexation,1,2,MX,21,0,10.5,,31.5
+4,573103410,Bases de données,4,2,Fond,MX,573103412,Administration des bases de données,1,2,MX,10.5,0,21,,31.5
+4,573103410,Bases de données,4,2,Fond,MX,573103411,Entrepôts de données,1,2,MX,21,0,0,,21
+4,573103440,Intelligence artificielle,4,2,Fond,MX,573103417,Fondements de l'intelligence artificielle (programmation IA),2,4,MX,21,0,21,,42
+4,573103450,Langue et éthique,6,3,Trans,CC,573103420,Projet fédéré (méthode Agile),1,2,CC,0,0,21,,21
+4,573103450,Langue et éthique,6,3,Trans,CC,573103418,Anglais 4,1,2,CC,0,21,0,,21
+4,573103450,Langue et éthique,6,3,Trans,CC,573103419,"Droit informatique, protection des données et éthique",1,2,CC,21,0,0,,21
+4,169905724,Web et Java EE,6,3,,CC,169915861,Mini-projet Java EE,1.5,3,CC,10.5,,10.5,,
+4,169905724,Web et Java EE,6,3,,CC,169915862,Mini-projet web,1.5,3,CC,10.5,,10.5,,
+5,573103510,Cloud & Big Data,5,2.5,Fond,MX,573103512,Virtualisation et Cloud,1.5,3,MX,21,0,21,,42
+5,573103510,Cloud & Big Data,5,2.5,Fond,MX,573103511,Framework et techniques Big Data,1,2,MX,10.5,0,21,,31.5
+5,573103520,Développement d'applications,5,2.5,Fond,MX,573103522,Développement d'applications réparties,1.5,3,MX,21,0,21,,42
+5,573103520,Développement d'applications,5,2.5,Fond,MX,573103521,Développement mobile,1,2,MX,10.5,0,21,,31.5
+5,573103530,Machine Learning et sécurité,4,2,Fond,MX,573103531,Machine Learning,1,2,MX,21,0,21,,42
+5,573103530,Machine Learning et sécurité,4,2,Fond,MX,573103532,Sécurité informatique,1,2,MX,21,0,10.5,,31.5
+5,573103540,Architecture SOA et services Web,4,2,Fond,MX,573103541,Architecture SOA et services Web,2,4,MX,21,0,21,,42
+5,573103550,Langue et entrepreneuriat,6,3,Trans,CC,573103553,Préparation à l'environnement professionnel,1,2,CC,10.5,10.5,0,,21
+5,573103550,Langue et entrepreneuriat,6,3,Trans,CC,573103552,Entrepreneuriat,1,2,CC,21,0,0,,21
+5,573103550,Langue et entrepreneuriat,6,3,Trans,CC,573103551,Anglais 5,1,2,CC,21,0,0,,21
+5,9999875828,Data Science et IoT,6,3,,MX,169922338,Développement IoT,1.5,3,MX,10.5,,21,,
+5,9999875828,Data Science et IoT,6,3,,MX,169922339,Mini-projet Data Science,1.5,3,CC,10.5,,21,,
+6,573103610,Projet de fin d'études,30,15,Fond,MX,573103611,PFE,15,30,MX,0,0,0,,0

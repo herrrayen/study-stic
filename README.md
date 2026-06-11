@@ -76,7 +76,9 @@ study-stic/
 │   ├── first-year-program.json      # Original curriculum data
 │   ├── first-year-program.csv
 │   ├── technologies-information-communication-program.json  # Computer Science program
-│   └── technologies-information-communication-program.csv
+│   ├── technologies-information-communication-program.csv
+│   ├── electronique-electrotechnique-automatique-program.json  # Electronics/Automation program
+│   └── electronique-electrotechnique-automatique-program.csv
 ├── public/                 # Static assets
 └── package.json
 ```

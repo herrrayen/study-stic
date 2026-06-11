@@ -2,13 +2,159 @@
   "institution": "Institut Supérieur des technologies de l'Information et de la Communication",
   "degreeType": "Licence",
   "domain": "Sciences Exactes et Technologies",
-  "mention": "Science de l’Informatique \"Computer Science\"",
-  "specialty": "Tronc commun / Génie Logiciel et Système d'Information",
-  "notes": [
-    "Cr: Crédit",
-    "Coef: Coefficient",
-    "Nat: Nature",
-    "Rg: Régime d'examen"
-  ],
-  "source": "updated mention-based program dataset"
+  "mention": "Science de l'Informatique \"Computer Science\"",
+  "speciality": "Génie Logiciel et Système d'Information",
+  "notes": {
+    "Cr": "Crédit",
+    "Coef": "Coefficient",
+    "Nat": "Nature",
+    "Rg": "Régime d'examen"
+  },
+  "semesters": [
+    {
+      "number": 1,
+      "teachingUnits": [
+        { "code": "573199130", "label": "Systèmes d'exploitation et architecture", "credits": 7, "coefficient": 3.5, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573199131", "label": "Système d'exploitation 1", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 21, "td": 0, "tp": 21, "integrated": null, "total": 42 } },
+          { "code": "573199132", "label": "Systèmes logiques et architecture des ordinateurs", "coefficient": 2, "credits": 4, "examRegime": "MX", "hours": { "course": 31.5, "td": 10.5, "tp": 10.5, "integrated": null, "total": 52.5 } }
+        ] },
+        { "code": "573199140", "label": "Logique et multimédia", "credits": 6, "coefficient": 3, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573199142", "label": "Technologies multimédias", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 21, "td": 0, "tp": 21, "integrated": null, "total": 42 } },
+          { "code": "573199141", "label": "Logique formelle", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 21, "td": 10.5, "tp": 0, "integrated": null, "total": 31.5 } }
+        ] },
+        { "code": "573199120", "label": "Algorithmique et programmation 1", "credits": 7, "coefficient": 3.5, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573199121", "label": "Algorithmique et structure de données", "coefficient": 2, "credits": 4, "examRegime": "MX", "hours": { "course": 21, "td": 21, "tp": 0, "integrated": null, "total": 42 } },
+          { "code": "573199122", "label": "Atelier programmation 1", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 10.5, "td": 0, "tp": 31.5, "integrated": null, "total": 42 } }
+        ] },
+        { "code": "573199110", "label": "Mathématiques 1", "credits": 6, "coefficient": 3, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573199112", "label": "Analyse 1", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 21, "td": 21, "tp": 0, "integrated": null, "total": 42 } },
+          { "code": "573199111", "label": "Algèbre 1", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 21, "td": 21, "tp": 0, "integrated": null, "total": 42 } }
+        ] },
+        { "code": "573199150", "label": "Unité transversale", "credits": 4, "coefficient": 2, "nature": "Trans", "examRegime": "CC", "courses": [
+          { "code": "573199152", "label": "Techniques de communication 1", "coefficient": 1, "credits": 2, "examRegime": "CC", "hours": { "course": 0, "td": 21, "tp": 0, "integrated": null, "total": 21 } },
+          { "code": "573199151", "label": "Anglais 1", "coefficient": 1, "credits": 2, "examRegime": "CC", "hours": { "course": 0, "td": 21, "tp": 0, "integrated": null, "total": 21 } }
+        ] }
+      ]
+    },
+    {
+      "number": 2,
+      "teachingUnits": [
+        { "code": "573199210", "label": "Mathématiques 2", "credits": 6, "coefficient": 3, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573199212", "label": "Analyse 2", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 21, "td": 21, "tp": 0, "integrated": null, "total": 42 } },
+          { "code": "573199211", "label": "Algèbre 2", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 21, "td": 21, "tp": 0, "integrated": null, "total": 42 } }
+        ] },
+        { "code": "573199240", "label": "Bases de données", "credits": 4, "coefficient": 2, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573199241", "label": "Fondements des bases de données", "coefficient": 2, "credits": 4, "examRegime": "MX", "hours": { "course": 21, "td": 21, "tp": 0, "integrated": null, "total": 42 } }
+        ] },
+        { "code": "573199230", "label": "Systèmes d'exploitation et réseaux", "credits": 7, "coefficient": 3.5, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573199232", "label": "Fondements des réseaux", "coefficient": 2, "credits": 4, "examRegime": "MX", "hours": { "course": 31.5, "td": 0, "tp": 10.5, "integrated": null, "total": 42 } },
+          { "code": "573199231", "label": "Système d'exploitation 2", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 21, "td": 0, "tp": 21, "integrated": null, "total": 42 } }
+        ] },
+        { "code": "573199220", "label": "Algorithmique et programmation 2", "credits": 7, "coefficient": 3.5, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573199223", "label": "Programmation Python", "coefficient": 1, "credits": 2, "examRegime": "MX", "hours": { "course": 10.5, "td": 0, "tp": 21, "integrated": null, "total": 31.5 } },
+          { "code": "573199221", "label": "Algorithmique, structure de données et complexité", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 21, "td": 21, "tp": 0, "integrated": null, "total": 42 } },
+          { "code": "573199222", "label": "Atelier de programmation 2", "coefficient": 1, "credits": 2, "examRegime": "MX", "hours": { "course": 10.5, "td": 0, "tp": 31.5, "integrated": null, "total": 42 } }
+        ] },
+        { "code": "573199250", "label": "Unité transversale", "credits": 6, "coefficient": 3, "nature": "Trans", "examRegime": "CC", "courses": [
+          { "code": "573199253", "label": "Culture et compétences numériques", "coefficient": 1, "credits": 2, "examRegime": "CC", "hours": { "course": 0, "td": 0, "tp": 21, "integrated": null, "total": 21 } },
+          { "code": "573199252", "label": "Techniques de communication 2", "coefficient": 1, "credits": 2, "examRegime": "CC", "hours": { "course": 0, "td": 21, "tp": 0, "integrated": null, "total": 21 } },
+          { "code": "573199251", "label": "Anglais 2", "coefficient": 1, "credits": 2, "examRegime": "CC", "hours": { "course": 0, "td": 21, "tp": 0, "integrated": null, "total": 21 } }
+        ] }
+      ]
+    },
+    {
+      "number": 3,
+      "teachingUnits": [
+        { "code": "573103310", "label": "Probabilité", "credits": 4, "coefficient": 2, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573103311", "label": "Probabilité et statistique", "coefficient": 2, "credits": 4, "examRegime": "MX", "hours": { "course": 21, "td": 10.5, "tp": 10.5, "integrated": null, "total": 42 } }
+        ] },
+        { "code": "573103350", "label": "CPOO", "credits": 7, "coefficient": 3.5, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573103314", "label": "Conception des systèmes d'information", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 21, "td": 21, "tp": 0, "integrated": null, "total": 42 } },
+          { "code": "573103315", "label": "Programmation Java", "coefficient": 2, "credits": 4, "examRegime": "MX", "hours": { "course": 21, "td": 0, "tp": 42, "integrated": null, "total": 63 } }
+        ] },
+        { "code": "573103320", "label": "Automates et optimisation", "credits": 4, "coefficient": 2, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573103313", "label": "Graphes et optimisation", "coefficient": 1, "credits": 2, "examRegime": "MX", "hours": { "course": 21, "td": 10.5, "tp": 0, "integrated": null, "total": 42 } },
+          { "code": "573103312", "label": "Théorie des langages des automates", "coefficient": 1, "credits": 2, "examRegime": "MX", "hours": { "course": 21, "td": 10.5, "tp": 0, "integrated": null, "total": 31.5 } }
+        ] },
+        { "code": "573103330", "label": "Bases de données et réseaux", "credits": 5, "coefficient": 2.5, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573103316", "label": "Ingénierie des bases de données", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 21, "td": 0, "tp": 21, "integrated": null, "total": 42 } },
+          { "code": "573103317", "label": "Services des réseaux", "coefficient": 1, "credits": 2, "examRegime": "MX", "hours": { "course": 21, "td": 0, "tp": 10.5, "integrated": null, "total": 31.5 } }
+        ] },
+        { "code": "573103340", "label": "Langue et culture", "credits": 4, "coefficient": 2, "nature": "Trans", "examRegime": "CC", "courses": [
+          { "code": "573103319", "label": "Gestion d'entreprise", "coefficient": 1, "credits": 2, "examRegime": "CC", "hours": { "course": 21, "td": 0, "tp": 0, "integrated": null, "total": 21 } },
+          { "code": "573103318", "label": "Anglais 3", "coefficient": 1, "credits": 2, "examRegime": "CC", "hours": { "course": 0, "td": 21, "tp": 0, "integrated": null, "total": 21 } }
+        ] },
+        { "code": "169905723", "label": "Web & Images", "credits": 6, "coefficient": 3, "nature": null, "examRegime": "MX", "courses": [
+          { "code": "169915860", "label": "Traitement d'images", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 21, "td": null, "tp": 10.5, "integrated": null, "total": null } },
+          { "code": "169915859", "label": "Front-end web", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 21, "td": null, "tp": 10.5, "integrated": null, "total": null } }
+        ] }
+      ]
+    },
+    {
+      "number": 4,
+      "teachingUnits": [
+        { "code": "573103430", "label": "Compilation & tests", "credits": 5, "coefficient": 2.5, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573103416", "label": "Tests de logiciels (certification ISTQB)", "coefficient": 1, "credits": 2, "examRegime": "MX", "hours": { "course": 21, "td": 0, "tp": 10.5, "integrated": null, "total": 31.5 } },
+          { "code": "573103415", "label": "Techniques de compilation", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 21, "td": 10.5, "tp": 21, "integrated": null, "total": 52.5 } }
+        ] },
+        { "code": "573103420", "label": "Indexation et Web", "credits": 5, "coefficient": 2.5, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573103414", "label": "Technologies et programmation web", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 21, "td": 0, "tp": 21, "integrated": null, "total": 42 } },
+          { "code": "573103413", "label": "Techniques d'indexation", "coefficient": 1, "credits": 2, "examRegime": "MX", "hours": { "course": 21, "td": 0, "tp": 10.5, "integrated": null, "total": 31.5 } }
+        ] },
+        { "code": "573103410", "label": "Bases de données", "credits": 4, "coefficient": 2, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573103412", "label": "Administration des bases de données", "coefficient": 1, "credits": 2, "examRegime": "MX", "hours": { "course": 10.5, "td": 0, "tp": 21, "integrated": null, "total": 31.5 } },
+          { "code": "573103411", "label": "Entrepôts de données", "coefficient": 1, "credits": 2, "examRegime": "MX", "hours": { "course": 21, "td": 0, "tp": 0, "integrated": null, "total": 21 } }
+        ] },
+        { "code": "573103440", "label": "Intelligence artificielle", "credits": 4, "coefficient": 2, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573103417", "label": "Fondements de l'intelligence artificielle (programmation IA)", "coefficient": 2, "credits": 4, "examRegime": "MX", "hours": { "course": 21, "td": 0, "tp": 21, "integrated": null, "total": 42 } }
+        ] },
+        { "code": "573103450", "label": "Langue et éthique", "credits": 6, "coefficient": 3, "nature": "Trans", "examRegime": "CC", "courses": [
+          { "code": "573103420", "label": "Projet fédéré (méthode Agile)", "coefficient": 1, "credits": 2, "examRegime": "CC", "hours": { "course": 0, "td": 0, "tp": 21, "integrated": null, "total": 21 } },
+          { "code": "573103418", "label": "Anglais 4", "coefficient": 1, "credits": 2, "examRegime": "CC", "hours": { "course": 0, "td": 21, "tp": 0, "integrated": null, "total": 21 } },
+          { "code": "573103419", "label": "Droit informatique, protection des données et éthique", "coefficient": 1, "credits": 2, "examRegime": "CC", "hours": { "course": 21, "td": 0, "tp": 0, "integrated": null, "total": 21 } }
+        ] },
+        { "code": "169905724", "label": "Web et Java EE", "credits": 6, "coefficient": 3, "nature": null, "examRegime": "CC", "courses": [
+          { "code": "169915861", "label": "Mini-projet Java EE", "coefficient": 1.5, "credits": 3, "examRegime": "CC", "hours": { "course": 10.5, "td": null, "tp": 10.5, "integrated": null, "total": null } },
+          { "code": "169915862", "label": "Mini-projet web", "coefficient": 1.5, "credits": 3, "examRegime": "CC", "hours": { "course": 10.5, "td": null, "tp": 10.5, "integrated": null, "total": null } }
+        ] }
+      ]
+    },
+    {
+      "number": 5,
+      "teachingUnits": [
+        { "code": "573103510", "label": "Cloud & Big Data", "credits": 5, "coefficient": 2.5, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573103512", "label": "Virtualisation et Cloud", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 21, "td": 0, "tp": 21, "integrated": null, "total": 42 } },
+          { "code": "573103511", "label": "Framework et techniques Big Data", "coefficient": 1, "credits": 2, "examRegime": "MX", "hours": { "course": 10.5, "td": 0, "tp": 21, "integrated": null, "total": 31.5 } }
+        ] },
+        { "code": "573103520", "label": "Développement d'applications", "credits": 5, "coefficient": 2.5, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573103522", "label": "Développement d'applications réparties", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 21, "td": 0, "tp": 21, "integrated": null, "total": 42 } },
+          { "code": "573103521", "label": "Développement mobile", "coefficient": 1, "credits": 2, "examRegime": "MX", "hours": { "course": 10.5, "td": 0, "tp": 21, "integrated": null, "total": 31.5 } }
+        ] },
+        { "code": "573103530", "label": "Machine Learning et sécurité", "credits": 4, "coefficient": 2, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573103531", "label": "Machine Learning", "coefficient": 1, "credits": 2, "examRegime": "MX", "hours": { "course": 21, "td": 0, "tp": 21, "integrated": null, "total": 42 } },
+          { "code": "573103532", "label": "Sécurité informatique", "coefficient": 1, "credits": 2, "examRegime": "MX", "hours": { "course": 21, "td": 0, "tp": 10.5, "integrated": null, "total": 31.5 } }
+        ] },
+        { "code": "573103540", "label": "Architecture SOA et services Web", "credits": 4, "coefficient": 2, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573103541", "label": "Architecture SOA et services Web", "coefficient": 2, "credits": 4, "examRegime": "MX", "hours": { "course": 21, "td": 0, "tp": 21, "integrated": null, "total": 42 } }
+        ] },
+        { "code": "573103550", "label": "Langue et entrepreneuriat", "credits": 6, "coefficient": 3, "nature": "Trans", "examRegime": "CC", "courses": [
+          { "code": "573103553", "label": "Préparation à l'environnement professionnel", "coefficient": 1, "credits": 2, "examRegime": "CC", "hours": { "course": 10.5, "td": 10.5, "tp": 0, "integrated": null, "total": 21 } },
+          { "code": "573103552", "label": "Entrepreneuriat", "coefficient": 1, "credits": 2, "examRegime": "CC", "hours": { "course": 21, "td": 0, "tp": 0, "integrated": null, "total": 21 } },
+          { "code": "573103551", "label": "Anglais 5", "coefficient": 1, "credits": 2, "examRegime": "CC", "hours": { "course": 21, "td": 0, "tp": 0, "integrated": null, "total": 21 } }
+        ] },
+        { "code": "9999875828", "label": "Data Science et IoT", "credits": 6, "coefficient": 3, "nature": null, "examRegime": "MX", "courses": [
+          { "code": "169922338", "label": "Développement IoT", "coefficient": 1.5, "credits": 3, "examRegime": "MX", "hours": { "course": 10.5, "td": null, "tp": 21, "integrated": null, "total": null } },
+          { "code": "169922339", "label": "Mini-projet Data Science", "coefficient": 1.5, "credits": 3, "examRegime": "CC", "hours": { "course": 10.5, "td": null, "tp": 21, "integrated": null, "total": null } }
+        ] }
+      ]
+    },
+    {
+      "number": 6,
+      "teachingUnits": [
+        { "code": "573103610", "label": "Projet de fin d'études", "credits": 30, "coefficient": 15, "nature": "Fond", "examRegime": "MX", "courses": [
+          { "code": "573103611", "label": "PFE", "coefficient": 15, "credits": 30, "examRegime": "MX", "hours": { "course": 0, "td": 0, "tp": 0, "integrated": null, "total": 0 } }
+        ] }
+      ]
+    }
+  ]
 }

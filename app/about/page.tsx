@@ -2,34 +2,29 @@ export default function About() {
   return (
     <section className="page-shell">
       <article className="page-card">
-        <h1>About Study-Stic</h1>
+        <h1>À propos de Study-Stic</h1>
         <p className="hero-sub">
-          Study-Stic is a student-driven platform designed to provide ISTIC
-          students with easy access to past exams, course materials, and other
-          academic resources. Our mission is to empower students by organizing
-          and making these resources searchable, helping them prepare smarter
-          for their studies.
+          Study-Stic est une plateforme créée par des étudiants pour offrir aux
+          étudiants de l&apos;ISTIC un accès simple aux anciens examens, aux supports
+          de cours et aux ressources académiques utiles.
         </p>
-        <h2>Our Story</h2>
+        <h2>Notre histoire</h2>
         <p>
-          Study-Stic was born out of the need for a centralized hub where ISTIC
-          students could find and share academic resources. We understand the
-          challenges students face in finding reliable materials, and we wanted
-          to create a solution that would make their academic journey easier and
-          more efficient.
+          Study-Stic est né du besoin d&apos;avoir un espace centralisé où les
+          étudiants de l&apos;ISTIC peuvent trouver et partager des ressources
+          fiables. Notre objectif est de rendre le parcours académique plus
+          simple, plus organisé et plus efficace.
         </p>
-        <h2>Our Team</h2>
+        <h2>Notre équipe</h2>
         <p>
-          Our team is made up of ISTIC students who are passionate about
-          education and technology. We are committed to continuously improving
-          Study-Stic and expanding our offerings to better serve our fellow
-          students.
+          Notre équipe est composée d&apos;étudiants de l&apos;ISTIC passionnés par
+          l&apos;éducation et la technologie. Nous améliorons continuellement
+          Study-Stic afin de mieux servir les étudiants.
         </p>
-        <h2>Contact Us</h2>
+        <h2>Nous contacter</h2>
         <p>
-          If you have any questions, suggestions, or would like to contribute to
-          Study-Stic, please don't hesitate to reach out to us. You can contact
-          us at{" "}
+          Pour toute question, suggestion ou contribution, vous pouvez nous
+          écrire à{" "}
           <a className="btn-ghost" href="mailto:info@study-stic.fr">
             info@study-stic.fr
           </a>

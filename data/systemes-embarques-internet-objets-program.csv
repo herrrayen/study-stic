@@ -1,0 +1,60 @@
+semester,ue_code,ue_label,ue_credits,ue_coefficient,ue_nature,ue_exam_regime,course_code,course_label,course_coefficient,course_credits,course_exam_regime,hours_course,hours_td,hours_tp,hours_integrated,hours_total
+1,573299130,Matériels et logiciels 1,7,3.5,Fond,MX,573299131,Système d'exploitation 1,2,4,MX,21,0,21,,42
+1,573299130,Matériels et logiciels 1,7,3.5,Fond,MX,573299132,Systèmes logiques,1.5,3,MX,21,10.5,10.5,,42
+1,573299120,Physique 1,6,3,Fond,MX,573299121,Électricité - électronique,2,4,MX,31.5,10.5,10.5,,52.5
+1,573299120,Physique 1,6,3,Fond,MX,573299122,Propagation et rayonnement,1,2,MX,21,10.5,0,,31.5
+1,573299021,Mathématiques 1,6,3,Fond,MX,573299111,Analyse 1,1.5,3,MX,21,21,0,,42
+1,573299021,Mathématiques 1,6,3,Fond,MX,573299110,Algèbre 1,1.5,3,MX,21,21,0,,42
+1,573299140,Algorithmique et programmation 1,7,3.5,Fond,MX,573299142,Atelier programmation 1,1.5,3,CC,10.5,0,31.5,,42
+1,573299140,Algorithmique et programmation 1,7,3.5,Fond,MX,573299141,Algorithmique et structures de données,2,4,MX,21,21,0,,42
+1,573299150,Langue et culture d'entreprise,4,2,Trans,CC,573299151,Anglais 1,1,2,CC,0,21,0,,21
+1,573299150,Langue et culture d'entreprise,4,2,Trans,CC,573299152,Techniques de communication 1,1,2,CC,0,21,0,,21
+2,573299220,Physique 2,4,2,Fond,MX,573299222,Initiation au traitement du signal,1,2,MX,21,0,10.5,,31.5
+2,573299220,Physique 2,4,2,Fond,MX,573299221,Fonctions électroniques,1,2,MX,21,10.5,0,,31.5
+2,573299240,Algorithmique et programmation 2,6,3,Fond,MX,573299241,"Algorithmique, structures des données",2,4,MX,21,21,0,,42
+2,573299240,Algorithmique et programmation 2,6,3,Fond,MX,573299242,Atelier programmation 2,1,2,CC,10.5,0,21,,31.5
+2,573299230,Matériels et réseaux,6,3,Fond,MX,573299232,Transmission de données,1,2,MX,21,10.5,0,,31.5
+2,573299230,Matériels et réseaux,6,3,Fond,MX,573299231,Architecture des ordinateurs,2,4,MX,21,10.5,10.5,,42
+2,573299250,Systèmes d'exploitation,4,2,Fond,MX,573299251,Systèmes d'exploitation 2,2,4,MX,21,0,21,,42
+2,573299210,Mathématiques 2,4,2,Fond,MX,573299212,Analyse 2,1,2,MX,21,10.5,0,,31.5
+2,573299210,Mathématiques 2,4,2,Fond,MX,573299211,Algèbre 2,1,2,MX,21,10.5,0,,31.5
+2,573299260,Langues et culture numérique,6,3,Trans,CC,573299263,Culture et compétences numériques,1,2,CC,0,0,21,,21
+2,573299260,Langues et culture numérique,6,3,Trans,CC,573299261,Anglais 2,1,2,CC,0,21,0,,21
+2,573299260,Langues et culture numérique,6,3,Trans,CC,573299262,Techniques de communication 2,1,2,CC,0,21,0,,21
+3,573201310,Probabilité et optimisation,4,2,Fond,MX,573201312,Probabilité statistique,1,2,MX,21,10.5,0,,31.5
+3,573201310,Probabilité et optimisation,4,2,Fond,MX,573201311,Graphes et optimisation,1,2,MX,21,10.5,0,,31.5
+3,573201320,Réseaux locaux et technologies multimédia,6,3,Fond,MX,573201314,Technologies multimédia,1,2,MX,21,10.5,0,,31.5
+3,573201320,Réseaux locaux et technologies multimédia,6,3,Fond,MX,573201313,Réseaux locaux et industriels,2,4,MX,31.5,0,10.5,,42
+3,573201330,Systèmes d'information,4,2,Fond,MX,573201315,Méthodologie de conception de logiciel,1,2,MX,21,10.5,0,,31.5
+3,573201330,Systèmes d'information,4,2,Fond,MX,573201316,Fondements des bases de données,1,2,MX,21,10.5,0,,31.5
+3,573201340,Programmation,6,3,Fond,MX,573201318,Programmation en Python,1.5,3,MX,21,0,21,,42
+3,573201340,Programmation,6,3,Fond,MX,573201317,Programmation orientée objet,1.5,3,MX,21,0,21,,42
+3,573201350,Langues et culture d'entreprise,4,2,Trans,CC,573201320,Culture d'entreprise,1,2,CC,21,0,0,,21
+3,573201350,Langues et culture d'entreprise,4,2,Trans,CC,573201319,Anglais 3,1,2,CC,0,21,0,,21
+3,169905725,Unités optionnelles 1,6,3,,MX,169915863,Capteurs & instrumentation,1.5,3,,21,10.5,,,
+3,169905725,Unités optionnelles 1,6,3,,MX,169915864,Programmation pour cible embarquée,1.5,3,,21,10.5,,,
+4,573201410,Programmation web & mobile,6,3,Fond,MX,573201412,Développement mobile,1.5,3,MX,21,0,21,,42
+4,573201410,Programmation web & mobile,6,3,Fond,MX,573201411,Programmation web,1.5,3,MX,21,0,21,,42
+4,573201420,Technologies pour systèmes embarqués,7,3.5,Fond,MX,573201413,Conception des circuits logiques & synthèse VHDL,1.5,3,MX,21,10.5,21,,52.5
+4,573201420,Technologies pour systèmes embarqués,7,3.5,Fond,MX,573201414,Système sur puce (SoC) & technologies d'interfaçage,2,4,MX,31.5,10.5,21,,63
+4,573201430,Test logiciel & sécurité informatique,4,2,Fond,MX,573201415,Test logiciel (Certification ISTQB),1,2,MX,21,10.5,0,,31.5
+4,573201430,Test logiciel & sécurité informatique,4,2,Fond,MX,573201416,Sécurité informatique,1,2,MX,21,0,10.5,,31.5
+4,573201440,Langue et éthique,7,3.5,Trans,CC,573201419,Projet fédéré (méthode agile),1.5,3,CC,0,21,0,,21
+4,573201440,Langue et éthique,7,3.5,Trans,CC,573201417,Anglais 4,1,2,CC,0,21,0,,21
+4,573201440,Langue et éthique,7,3.5,Trans,CC,573201418,"Droit informatique, protection des données et éthique",1,2,CC,21,0,0,,21
+4,169905726,Unités optionnelles 2,6,3,,MX,169915865,Robotique,1.5,3,MX,10.5,,21,,
+4,169905726,Unités optionnelles 2,6,3,,MX,169915866,Prototypage des circuits imprimés,1.5,3,MX,21,,10.5,,
+5,573201520,Architecture et sécurité pour l'IoT,5,2.5,Fond,MX,573201521,Architecture IoT,1.5,3,MX,21,0,21,,42
+5,573201520,Architecture et sécurité pour l'IoT,5,2.5,Fond,MX,573201522,Sécurité IoT,1,2,MX,21,0,0,,21
+5,573201530,Réseaux sans fil et cloud,6,3,Fond,MX,573201531,Cloud et virtualisation,2,4,MX,21,0,10.5,,31.5
+5,573201530,Réseaux sans fil et cloud,6,3,Fond,MX,573201532,Technologie des réseaux sans fil pour l'IoT,1,2,MX,21,0,10.5,,31.5
+5,573201540,Conception et mise en oeuvre de systèmes,4,2,Fond,MX,573201542,Conception d'objets connectés (Co-design),1,2,MX,21,0,21,,42
+5,573201540,Conception et mise en oeuvre de systèmes,4,2,Fond,MX,573201541,Systèmes temps réel,1,2,MX,21,0,10.5,,31.5
+5,573201510,Big data & IA,5,2.5,Fond,MX,573201512,Big data,1,2,MX,21,0,10.5,,31.5
+5,573201510,Big data & IA,5,2.5,Fond,MX,573201511,IA et machine learning,1.5,3,MX,21,0,21,,42
+5,573201550,Langue et entrepreneuriat,6,3,Trans,CC,573201552,Entrepreneuriat,1,2,CC,21,0,0,,21
+5,573201550,Langue et entrepreneuriat,6,3,Trans,CC,573201551,Anglais 5,1,2,CC,0,21,0,,21
+5,573201550,Langue et entrepreneuriat,6,3,Trans,CC,573201553,Préparation à l'environnement professionnel,1,2,CC,21,0,0,,21
+5,9999875829,Unités optionnelles S5,4,3,,MX,169922341,Préparation à la certification CLAD,2,2,CC,10.5,,21,,
+5,9999875829,Unités optionnelles S5,4,3,,MX,169922340,Linux embarqué,1,2,MX,21,,10.5,,
+6,573201610,Projet de fin d'études,30,15,Fond,MX,573201611,Projet de fin d'études,15,30,MX,0,0,0,,0

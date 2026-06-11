@@ -6,7 +6,7 @@ type PageTemplateProps = {
 
 export default function PageTemplate({
   title,
-  description = "This page is ready for your content. Update the copy and details here whenever you are ready.",
+  description = "Cette page est prête à recevoir votre contenu. Ajoutez les informations dès qu'elles sont disponibles.",
   children,
 }: PageTemplateProps) {
   return (

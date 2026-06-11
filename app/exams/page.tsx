@@ -3,8 +3,8 @@ import PageTemplate from "@/components/page-template";
 export default function ExamsPage() {
   return (
     <PageTemplate
-      title="Exam resources"
-      description="Add past exams, revision notes, and study material here when you are ready."
+      title="Ressources d'examens"
+      description="Ajoutez ici les anciens examens, les notes de révision et les supports de préparation."
     />
   );
 }

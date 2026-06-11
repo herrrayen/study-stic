@@ -4,11 +4,11 @@ export default function Footer() {
       <div className="logo">
         <span className="logo-dot"></span> Study-stic
       </div>
-      <p>© 2026 Study-stic · For ISTIC students, by ISTIC students</p>
+      <p>© 2026 Study-stic · Pour les étudiants ISTIC, par les étudiants ISTIC</p>
       <div className="footer-links">
-        <a href="about">About</a>
+        <a href="about">À propos</a>
         <a href="contact">Contact</a>
-        <a href="contribute">Contribute</a>
+        <a href="contribute">Contribuer</a>
       </div>
     </footer>
   );

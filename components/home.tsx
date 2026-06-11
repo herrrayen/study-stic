@@ -4,15 +4,16 @@ export default function Home() {
       <article className="page-card hero-card">
         <div className="hero-content">
           <h1>
-            Your campus.Your <em>knowledge</em>. All in one place.
+            Votre campus. Vos <em>ressources</em>. Tout au même endroit.
           </h1>
           <p className="hero-sub">
-            Browse past exams, access course materials, and prepare smarter —
-            everything an ISTIC student needs, organized and searchable.
+            Consultez les anciens examens, accédez aux supports de cours et
+            préparez-vous plus efficacement. Tout ce dont un étudiant ISTIC a
+            besoin, organisé et facile à retrouver.
           </p>
           <div className="hero-actions">
-            <button className="btn-primary">Browse Exams →</button>
-            <button className="btn-ghost">Explore Courses</button>
+            <button className="btn-primary">Voir les examens →</button>
+            <button className="btn-ghost">Explorer les cours</button>
           </div>
         </div>
       </article>
